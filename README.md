@@ -1,26 +1,21 @@
 # Portfolio
 
-Personal portfolio site built with Next.js (App Router), TypeScript, and Tailwind CSS.
+Personal site for [Noah Aufner](https://github.com/noauf). Plain HTML and CSS — no build step.
 
-## Editing content
+## Files
 
-All text — name, role, about, projects, skills, education/experience, links — lives in
-[`src/content/portfolio.ts`](src/content/portfolio.ts). Edit that one file; the page reads from it.
+- [`index.html`](index.html) — page content
+- [`styles.css`](styles.css) — layout and colors
+- [`resume.pdf`](resume.pdf) — linked from the Resume button
 
-To add a resume, drop a `resume.pdf` into `public/` (the Resume button links to `/resume.pdf`).
-
-## Development
+## Local preview
 
 ```bash
-npm install
-npm run dev     # http://localhost:3000
-npm run lint
-npm run build
+python3 -m http.server 3000
 ```
 
-## Deploying to Vercel
+Then open http://localhost:3000.
 
-1. Push this repo to GitHub.
-2. Go to https://vercel.com/new, import the repo, and deploy with the defaults
-   (Vercel detects Next.js automatically — no configuration needed).
-3. Optionally add a custom domain under the project's Settings → Domains.
+## Deploy
+
+Push the repo and import it on [Vercel](https://vercel.com/new) or any static host. The site is just the files in the repo root.
