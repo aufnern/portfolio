@@ -1,21 +1,16 @@
 # Portfolio
 
-Personal site for [Noah Aufner](https://github.com/noauf). Plain HTML and CSS — no build step.
-
-## Files
-
-- [`index.html`](index.html) — page content
-- [`styles.css`](styles.css) — layout and colors
-- [`resume.pdf`](resume.pdf) — linked from the Resume button
+Personal site for [Noah Aufner](https://github.com/noauf). Vite + React, with live [ThreeUI](https://github.com/MengTo/threeui) Community scenes.
 
 ## Local preview
 
 ```bash
-python3 -m http.server 3000
+npm install
+npm run dev
 ```
 
 Then open http://localhost:3000.
 
 ## Deploy
 
-Push the repo and import it on [Vercel](https://vercel.com/new) or any static host. The site is just the files in the repo root.
+Push the repo and import it on [Vercel](https://vercel.com/new). The production build is `npm run build`, with static output in `dist/`.

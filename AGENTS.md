@@ -1,3 +1,3 @@
 # Portfolio
 
-This is a static HTML and CSS site. Edit `index.html` for content and `styles.css` for look and layout. There is no Next.js app, package.json, or build step.
+Vite + React site. Content lives in `src/App.jsx`; look and layout in `src/App.css`. Live WebGL scenes come from the ThreeUI Community package (`@designcodeio/threeui`).
