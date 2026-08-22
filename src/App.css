@@ -269,12 +269,6 @@ nav a:focus-visible {
   height: 100%;
   border: 0;
   background: #000;
-  opacity: 0;
-  transition: opacity 180ms ease-out;
-}
-
-.at-the-horizon__frame.is-ready {
-  opacity: 1;
 }
 
 .threeui-background > canvas {
@@ -303,6 +297,7 @@ nav a:focus-visible {
 }
 
 .hero-scene {
+  height: min(72vh, 640px);
   min-height: min(72vh, 640px);
   border: 1px solid var(--line);
   border-radius: 28px;
@@ -539,7 +534,8 @@ footer {
   }
 
   .hero-scene {
-    min-height: 58vw;
+    height: min(58vw, 420px);
+    min-height: min(58vw, 420px);
   }
 }
 
