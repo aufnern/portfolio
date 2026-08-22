@@ -19,6 +19,7 @@
 
 html {
   scroll-behavior: smooth;
+  color-scheme: dark;
 }
 
 body {
@@ -210,10 +211,16 @@ section p,
   transition: transform 180ms ease, border-color 180ms ease, background 180ms ease;
 }
 
-.button:hover,
-.button:focus-visible {
+.button:hover {
   transform: translateY(-1px);
   border-color: color-mix(in srgb, var(--ink) 35%, var(--line));
+}
+
+a:focus-visible,
+.button:focus-visible,
+nav a:focus-visible {
+  outline: 2px solid var(--accent-2);
+  outline-offset: 3px;
 }
 
 .button-solid {
@@ -320,6 +327,7 @@ section p,
 
 section {
   padding: 4.2rem 0 1.2rem;
+  scroll-margin-top: 5.5rem;
 }
 
 h2 {

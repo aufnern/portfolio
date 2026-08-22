@@ -81,7 +81,9 @@ const TIMELINE = [
 ];
 
 function usePrefersReducedMotion() {
-  const [reduced, setReduced] = useState(false);
+  const [reduced, setReduced] = useState(() =>
+    typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+  );
 
   useEffect(() => {
     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -196,7 +198,7 @@ export default function App() {
       <main id="main">
         <section className="hero" id="top">
           <div className="hero-copy">
-            <p className="meta">Baden, Austria · Origin coordinates</p>
+            <p className="meta">Baden, Austria</p>
             <h1>Noah Aufner</h1>
             <p className="role">HTL Spengergasse Student</p>
             <p className="lede">
@@ -227,7 +229,7 @@ export default function App() {
         </section>
 
         <section id="about">
-          <p className="kicker">Transmission</p>
+          <p className="kicker">01</p>
           <h2>About</h2>
           <div className="about-grid">
             <div className="glass about-copy">
@@ -264,7 +266,7 @@ export default function App() {
         </section>
 
         <section id="projects">
-          <p className="kicker">Artifacts</p>
+          <p className="kicker">02</p>
           <h2>Projects</h2>
           <div className="project-grid">
             {PROJECTS.map((project) => (
@@ -300,7 +302,7 @@ export default function App() {
         </section>
 
         <section id="skills">
-          <p className="kicker">Systems</p>
+          <p className="kicker">03</p>
           <h2>Skills</h2>
           <div className="skill-grid">
             <div className="glass">
@@ -335,7 +337,7 @@ export default function App() {
         </section>
 
         <section id="contact">
-          <p className="kicker">Open channel</p>
+          <p className="kicker">04</p>
           <h2>Contact</h2>
           <div className="glass contact-panel">
             <p>
